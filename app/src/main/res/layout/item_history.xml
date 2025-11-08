@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/card_history_item"
+    style="@style/Widget.LPR.HistoryItem"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/margin_sm"
+    app:cardCornerRadius="@dimen/corner_size_medium"
+    app:cardElevation="@dimen/card_elevation_small"
+    app:cardBackgroundColor="@color/surface_color"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?android:attr/selectableItemBackground"
+    android:transitionName="card_transition">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="@dimen/padding_md">
+
+        <!-- 缩略图区域 -->
+        <ImageView
+            android:id="@+id/iv_thumbnail"
+            android:layout_width="@dimen/icon_size_xl"
+            android:layout_height="@dimen/icon_size_xl"
+            android:layout_marginEnd="@dimen/margin_md"
+            android:contentDescription="识别图片缩略图"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/ic_placeholder"
+            tools:ignore="ContentDescription">
+        </ImageView>
+
+        <!-- 信息内容区域 -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:weightSum="1"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:paddingVertical="@dimen/padding_xs">
+
+            <!-- 日期时间 -->
+            <TextView
+                android:id="@+id/tv_date_time"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="2023-08-15 14:30:25"
+                android:textAppearance="@style/TextAppearance.LPR.Caption"
+                android:textColor="@color/secondary_text_color"
+                android:ellipsize="end"
+                android:singleLine="true"
+                android:maxLines="1"
+                tools:text="2023-08-15 14:30:25">
+            </TextView>
+
+            <!-- 车牌号码 -->
+            <TextView
+                android:id="@+id/tv_plate_number"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginVertical="@dimen/margin_xxs"
+                android:text="京A12345"
+                android:textAppearance="@style/TextAppearance.LPR.Body"
+                android:textColor="@color/primary_text_color"
+                android:textFontWeight="500"
+                android:ellipsize="end"
+                android:singleLine="true"
+                android:maxLines="1"
+                tools:text="京A12345">
+            </TextView>
+
+            <!-- 车牌数量和置信度 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="start"
+                android:weightSum="100"
+                android:layout_marginTop="@dimen/margin_xxs">
+
+                <TextView
+                    android:id="@+id/tv_plate_count"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="1个车牌"
+                    android:textAppearance="@style/TextAppearance.LPR.Caption"
+                    android:textColor="@color/secondary_text_color"
+                    android:layout_weight="50"
+                    android:ellipsize="end"
+                    android:singleLine="true"
+                    tools:text="1个车牌">
+                </TextView>
+
+                <TextView
+                    android:id="@+id/tv_confidence"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="98.5%"
+                    android:textAppearance="@style/TextAppearance.LPR.Caption"
+                    android:textColor="@color/success_color"
+                    android:layout_weight="50"
+                    android:ellipsize="end"
+                    android:singleLine="true"
+                    tools:text="98.5%"
+                    android:gravity="end"
+                    android:maxLines="1">
+                </TextView>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- 删除按钮 -->
+        <ImageButton
+            android:id="@+id/btn_delete"
+            android:layout_width="@dimen/icon_size_md"
+            android:layout_height="@dimen/icon_size_md"
+            android:layout_marginStart="@dimen/margin_sm"
+            android:background="@android:color/transparent"
+            android:contentDescription="删除"
+            app:srcCompat="@android:drawable/ic_menu_delete"
+            app:tint="@color/error_color"
+            android:scaleType="centerInside"
+            tools:ignore="ContentDescription"
+            android:focusable="true"
+            android:clickable="true"
+            android:padding="@dimen/padding_xs">
+        </ImageButton>
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

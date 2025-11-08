@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">车牌识别系统</string>
+    
+    <!-- 主界面字符串 -->
+    <string name="title_main_activity">车牌识别系统</string>
+    <string name="button_camera">拍摄识别</string>
+    <string name="button_gallery">相册选择</string>
+    <string name="button_history">历史记录</string>
+    <string name="checkbox_multi_detect">多车牌识别模式</string>
+    <string name="check_multi_detect">识别多张车牌</string>
+    <string name="instructions">快速识别车牌，支持拍照和相册图片识别。点击拍摄按钮或从相册选择图片开始识别。</string>
+    <string name="image_preview">图片预览</string>
+    <string name="api_status_connected">API连接状态：已连接</string>
+    <string name="api_status_connecting">API连接状态：连接中...</string>
+    <string name="api_status_failed">API连接状态：连接失败</string>
+    <string name="app_intro">快速识别车牌，支持拍照和相册图片识别。点击拍摄按钮或从相册选择图片开始识别。</string>
+    
+    <!-- 结果界面字符串 -->
+    <string name="title_result_activity">识别结果</string>
+    <string name="label_plate_number">车牌号码：</string>
+    <string name="label_plate_color">车牌颜色：</string>
+    <string name="label_plate_type">车牌类型：</string>
+    <string name="label_confidence">置信度：</string>
+    <string name="button_copy">复制</string>
+    <string name="button_recognition_again">重新识别</string>
+    <string name="toast_copied">已复制到剪贴板</string>
+    <string name="toast_image_saved">图片已保存到相册</string>
+    <string name="toast_image_save_failed">图片保存失败</string>
+    <string name="no_plate_recognized">未能识别到车牌</string>
+    <string name="no_plate_results">未找到车牌识别结果</string>
+    
+    <!-- 历史记录界面字符串 -->
+    <string name="title_history_activity">识别历史</string>
+    <string name="button_clear_all">清空</string>
+    <string name="button_start_recognition">开始识别</string>
+    <string name="empty_history_text">暂无识别记录，开始识别车牌吧！</string>
+    <string name="dialog_clear_all_title">清空历史记录</string>
+    <string name="dialog_clear_all_message">确定要清空所有历史记录吗？此操作不可恢复。</string>
+    <string name="dialog_delete_title">删除记录</string>
+    <string name="dialog_delete_message">确定要删除此条历史记录吗？</string>
+    <string name="dialog_confirm">确定</string>
+    <string name="dialog_cancel">取消</string>
+    <string name="plate_count_format">%d 个车牌</string>
+    <string name="confidence_format">%.2f%%</string>
+    
+    <!-- 错误提示字符串 -->
+    <string name="error_image_loading_failed">图片加载失败</string>
+    <string name="error_image_encoding_failed">图片编码失败</string>
+    <string name="error_image_processing_exception">图片处理异常</string>
+    <string name="error_api_failed">API调用失败: %s</string>
+    <string name="error_network_request_failed">网络请求失败: %s</string>
+    <string name="error_api_connection_failed">API连接失败，请检查配置后重试</string>
+    <string name="error_network_exception">网络异常，请检查网络连接</string>
+    <string name="error_no_image_to_save">没有可保存的图片</string>
+    <string name="error_api_not_connected">API未连接，请稍后重试</string>
+    <!-- 权限相关字符串 -->
+    <string name="permission_camera_granted">相机权限已授予</string>
+    <string name="permission_camera_denied">相机权限被拒绝，无法使用拍摄功能</string>
+    <string name="permission_storage_granted">存储权限已授予</string>
+    <string name="permission_storage_denied">存储权限被拒绝，无法使用相册功能</string>
+    <string name="permission_camera_rationale">需要相机权限才能拍摄照片</string>
+    <string name="permission_storage_rationale">需要存储权限才能选择照片</string>
+</resources>

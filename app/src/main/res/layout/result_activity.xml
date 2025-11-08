@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_color"
+    tools:context=".ResultActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:padding="@dimen/padding_md"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- 图片预览区域 -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card_image_preview"
+                style="@style/Widget.LPR.Card"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_marginBottom="@dimen/margin_md"
+                app:cardElevation="@dimen/card_elevation"
+                app:layout_constraintDimensionRatio="16:9"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:id="@+id/iv_original_image"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:adjustViewBounds="true"
+                    android:contentDescription="@string/button_gallery"
+                    android:scaleType="centerInside"
+                    app:srcCompat="@drawable/ic_placeholder"
+                    tools:ignore="ContentDescription">
+                </ImageView>
+            </androidx.cardview.widget.CardView>
+
+            <!-- 识别结果标题 -->
+            <TextView
+                android:id="@+id/tv_result_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/margin_sm"
+                android:text="@string/title_result_activity"
+                android:textAppearance="@style/TextAppearance.LPR.Headline"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/card_image_preview">
+            </TextView>
+
+            <!-- 识别结果提示文本 -->
+            <TextView
+                android:id="@+id/tv_no_result"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:padding="@dimen/padding_lg"
+                android:text="@string/no_plate_recognized"
+                android:textAppearance="@style/TextAppearance.LPR.Subtitle"
+                android:textColor="@color/secondary_text_color"
+                android:visibility="gone"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/tv_result_title"
+                tools:visibility="visible">
+            </TextView>
+            <!-- 识别结果列表容器 -->
+            <LinearLayout
+                android:id="@+id/ll_results_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/tv_result_title"
+                tools:visibility="visible">
+
+                <!-- 车牌结果卡片示例 -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/margin_sm"
+                    app:cardBackgroundColor="@color/surface_variant"
+                    app:cardCornerRadius="@dimen/corner_size_medium"
+                    app:cardElevation="@dimen/card_elevation_small"
+                    tools:visibility="visible">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="@dimen/padding_md">
+
+                        <!-- 车牌号码行 -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:paddingVertical="@dimen/padding_xs">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/label_plate_number"
+                                android:textAppearance="@style/TextAppearance.LPR.Body"
+                                android:textColor="@color/secondary_text_color"
+                                android:weightSum="100"
+                                android:width="0dp"
+                                android:layout_weight="30">
+                            </TextView>
+
+                            <TextView
+                                android:id="@+id/tv_plate_number"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="@dimen/margin_sm"
+                                android:text="京A12345"
+                                android:textAppearance="@style/TextAppearance.LPR.Body"
+                                android:textColor="@color/primary_text_color"
+                                android:textFontWeight="50"
+                                android:layout_weight="50">
+                            </TextView>
+
+                            <Button
+                                android:id="@+id/btn_copy"
+                                style="@style/Widget.LPR.Button.Secondary"
+                                android:layout_width="0dp"
+                                android:layout_height="36dp"
+                                android:layout_marginStart="@dimen/margin_sm"
+                                android:text="@string/button_copy"
+                                android:textSize="@dimen/text_size_small"
+                                android:layout_weight="20"
+                                tools:ignore="UsingOnClickInXml">
+                            </Button>
+                        </LinearLayout>
+
+                        <!-- 车牌颜色行 -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:paddingVertical="@dimen/padding_xs">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:text="@string/label_plate_color"
+                                android:textAppearance="@style/TextAppearance.LPR.Body"
+                                android:textColor="@color/secondary_text_color"
+                                android:layout_weight="30">
+                            </TextView>
+
+                            <TextView
+                                android:id="@+id/tv_plate_color"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="@dimen/margin_sm"
+                                android:text="蓝色"
+                                android:textAppearance="@style/TextAppearance.LPR.Body"
+                                android:textColor="@color/primary_text_color"
+                                android:layout_weight="70">
+                            </TextView>
+                        </LinearLayout>
+
+                        <!-- 车牌类型行 -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:paddingVertical="@dimen/padding_xs">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:text="@string/label_plate_type"
+                                android:textAppearance="@style/TextAppearance.LPR.Body"
+                                android:textColor="@color/secondary_text_color"
+                                android:layout_weight="30">
+                            </TextView>
+
+                            <TextView
+                                android:id="@+id/tv_plate_type"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="@dimen/margin_sm"
+                                android:text="小型汽车"
+                                android:textAppearance="@style/TextAppearance.LPR.Body"
+                                android:textColor="@color/primary_text_color"
+                                android:layout_weight="70">
+                            </TextView>
+                        </LinearLayout>
+
+                        <!-- 置信度行 -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:paddingVertical="@dimen/padding_xs">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:text="@string/label_confidence"
+                                android:textAppearance="@style/TextAppearance.LPR.Body"
+                                android:textColor="@color/secondary_text_color"
+                                android:layout_weight="30">
+                            </TextView>
+
+                            <TextView
+                                android:id="@+id/tv_confidence"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="@dimen/margin_sm"
+                                android:text="98.5%"
+                                android:textAppearance="@style/TextAppearance.LPR.Body"
+                                android:textColor="@color/primary_text_color"
+                                android:layout_weight="70">
+                            </TextView>
+                        </LinearLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+
+            <!-- 加载指示器 -->
+            <ProgressBar
+                android:id="@+id/progress_bar"
+                style="?android:attr/progressBarStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margin_lg"
+                android:visibility="gone"
+                app:layout_constraintBottom_toTopOf="@+id/btn_recognition_again"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/ll_results_container"
+                tools:visibility="visible">
+            </ProgressBar>
+
+            <!-- 重新识别按钮 -->
+            <Button
+                android:id="@+id/btn_recognition_again"
+                style="@style/Widget.LPR.Button.Primary"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/button_height_normal"
+                android:layout_marginTop="@dimen/margin_lg"
+                android:layout_marginBottom="@dimen/margin_lg"
+                android:text="@string/button_recognition_again"
+                android:textAppearance="@style/TextAppearance.LPR.Body"
+                android:textColor="@color/on_primary"
+                android:textFontWeight="500"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                tools:ignore="UsingOnClickInXml">
+            </Button>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

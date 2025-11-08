@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主题颜色 -->
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="primary_color">#2196F3</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="primary_light">#BBDEFB</color>
+    <color name="secondary_color">#FF5722</color>
+    <color name="secondary_dark">#E64A19</color>
+    <color name="secondary_light">#FFCCBC</color>
+    <color name="accent_color">#00BCD4</color>
+
+    <!-- 文本颜色 -->
+    <color name="primary_text">#212121</color>
+    <color name="primary_text_color">#212121</color>
+    <color name="secondary_text">#757575</color>
+    <color name="secondary_text_color">#757575</color>
+    <color name="hint_text">#BDBDBD</color>
+    <color name="white_text">#FFFFFF</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#FFFFFF</color>
+
+    <!-- 背景颜色 -->
+    <color name="background_color">#F5F5F5</color>
+    <color name="surface_color">#FFFFFF</color>
+    <color name="surface_variant">#F0F0F0</color>
+    <color name="divider_color">#EEEEEE</color>
+    
+    <!-- 功能颜色 -->
+    <color name="black">#000000</color>
+    <color name="teal_200">#03DAC6</color>
+    <color name="teal_700">#018786</color>
+    <color name="error_color">#F44336</color>
+    <color name="success_color">#4CAF50</color>
+    <color name="warning_color">#FFC107</color>
+    <color name="info_color">#2196F3</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- 车牌颜色映射 -->
+    <color name="plate_color_blue">#005BAC</color>
+    <color name="plate_color_green">#006633</color>
+    <color name="plate_color_yellow">#FFFF00</color>
+    <color name="plate_color_white">#FFFFFF</color>
+    <color name="plate_color_black">#000000</color>
+
+    <!-- 车牌相关颜色 -->
+    <color name="plate_color_blue_dark">#003D82</color>
+    <color name="plate_color_blue_border">#002147</color>
+    <color name="plate_color_green_dark">#003300</color>
+    <color name="plate_color_green_border">#001A00</color>
+    <color name="plate_color_white_dark">#CCCCCC</color>
+    <color name="plate_color_white_border">#888888</color>
+    <color name="plate_color_black_dark">#222222</color>
+    <color name="plate_color_black_border">#444444</color>
+    <color name="plate_color_yellow_dark">#CC9900</color>
+    <color name="plate_color_yellow_border">#996600</color>
+</resources>

@@ -1,0 +1,100 @@
+<resources>
+    
+    <!-- 形状样式 -->
+    <style name="ShapeAppearance.LPR.SmallComponent" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerSize">@dimen/corner_size_small</item>
+    </style>
+    
+    <style name="ShapeAppearance.LPR.MediumComponent" parent="ShapeAppearance.MaterialComponents.MediumComponent">
+        <item name="cornerSize">@dimen/corner_size_medium</item>
+    </style>
+    
+    <style name="ShapeAppearance.LPR.LargeComponent" parent="ShapeAppearance.MaterialComponents.LargeComponent">
+        <item name="cornerSize">@dimen/corner_size_large</item>
+    </style>
+    
+    <!-- 按钮样式 -->
+    <style name="Widget.LPR.Button" parent="Widget.MaterialComponents.Button">
+        <item name="android:minHeight">@dimen/button_height_normal</item>
+        <item name="android:minWidth">@dimen/button_min_width</item>
+        <item name="android:textSize">@dimen/text_size_button</item>
+        <item name="cornerRadius">@dimen/corner_size_medium</item>
+        <item name="android:paddingLeft">@dimen/padding_lg</item>
+        <item name="android:paddingRight">@dimen/padding_lg</item>
+        <item name="android:letterSpacing">0.04</item>
+    </style>
+    
+    <!-- 定义ContainedButton样式以兼容引用 -->
+    <style name="Widget.MaterialComponents.Button.ContainedButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:minHeight">@dimen/button_height_normal</item>
+        <item name="android:minWidth">@dimen/button_min_width</item>
+        <item name="android:textSize">@dimen/text_size_button</item>
+        <item name="cornerRadius">@dimen/corner_size_medium</item>
+        <item name="android:paddingLeft">@dimen/padding_lg</item>
+        <item name="android:paddingRight">@dimen/padding_lg</item>
+        <item name="android:letterSpacing">0.04</item>
+    </style>
+    
+    <!-- Primary按钮样式 -->
+    <style name="ButtonStyle.Primary" parent="Widget.MaterialComponents.Button.ContainedButton">
+        <item name="android:backgroundTint">@color/primary_color</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+    
+    <!-- Secondary按钮样式 -->
+    <style name="ButtonStyle.Secondary" parent="Widget.MaterialComponents.Button.ContainedButton">
+        <item name="android:backgroundTint">@color/secondary_color</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+    
+    <!-- 主按钮样式 -->
+    <style name="Widget.LPR.Button.Primary" parent="Widget.LPR.Button">
+        <item name="backgroundTint">@color/primary_color</item>
+        <item name="android:textColor">@color/on_primary</item>
+    </style>
+    
+    <!-- 次要按钮样式 -->
+    <style name="Widget.LPR.Button.Secondary" parent="Widget.LPR.Button">
+        <item name="backgroundTint">@color/secondary_color</item>
+        <item name="android:textColor">@color/on_secondary</item>
+    </style>
+    
+    <!-- 卡片样式 -->
+    <style name="Widget.LPR.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/surface_color</item>
+        <item name="cardCornerRadius">@dimen/corner_size_medium</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+        <item name="contentPadding">@dimen/card_content_padding</item>
+    </style>
+    
+    <!-- 结果卡片样式 -->
+    <style name="Widget.LPR.ResultCard" parent="Widget.LPR.Card">
+        <item name="cardBackgroundColor">@color/surface_variant</item>
+    </style>
+    
+    <!-- 历史记录项样式 -->
+    <style name="Widget.LPR.HistoryItem" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">@dimen/corner_size_medium</item>
+        <item name="cardElevation">@dimen/card_elevation_small</item>
+        <item name="cardBackgroundColor">@color/surface_color</item>
+    </style>
+    
+    <!-- 文本样式 -->
+    <style name="TextAppearance.LPR.Headline" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:textSize">@dimen/text_size_headline</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    
+    <style name="TextAppearance.LPR.Subtitle" parent="TextAppearance.MaterialComponents.Subtitle1">
+        <item name="android:textSize">@dimen/text_size_subtitle</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+    
+    <style name="TextAppearance.LPR.Body" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textSize">@dimen/text_size_body</item>
+    </style>
+    
+    <style name="TextAppearance.LPR.Caption" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textSize">@dimen/text_size_caption</item>
+    </style>
+</resources>

@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 间距尺寸 -->
+    <dimen name="spacing_xxs">2dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xxl">48dp</dimen>
+    
+    <!-- 内边距 -->
+    <dimen name="padding_xxs">2dp</dimen>
+    <dimen name="padding_xs">4dp</dimen>
+    <dimen name="padding_sm">8dp</dimen>
+    <dimen name="padding_md">16dp</dimen>
+    <dimen name="padding_lg">24dp</dimen>
+    <dimen name="padding_xl">32dp</dimen>
+    <dimen name="padding_large">@dimen/padding_lg</dimen>
+    <dimen name="padding_medium">@dimen/padding_md</dimen>
+    <dimen name="padding_small">@dimen/padding_sm</dimen>
+    
+    <!-- 外边距 -->
+    <dimen name="margin_xxs">2dp</dimen>
+    <dimen name="margin_xs">4dp</dimen>
+    <dimen name="margin_sm">8dp</dimen>
+    <dimen name="margin_md">16dp</dimen>
+    <dimen name="margin_lg">24dp</dimen>
+    <dimen name="margin_xl">32dp</dimen>
+    <dimen name="margin_screen_horizontal">16dp</dimen>
+    <dimen name="margin_screen_vertical">16dp</dimen>
+    <dimen name="margin_small">@dimen/margin_sm</dimen>
+    <dimen name="margin_medium">@dimen/margin_md</dimen>
+    <dimen name="margin_large">@dimen/margin_lg</dimen>
+    
+    <!-- 圆角尺寸 -->
+    <dimen name="corner_size_xs">2dp</dimen>
+    <dimen name="corner_size_sm">4dp</dimen>
+    <dimen name="corner_size_medium">8dp</dimen>
+    <dimen name="corner_size_lg">16dp</dimen>
+    <dimen name="corner_size_xl">24dp</dimen>
+    <dimen name="corner_size_round">999dp</dimen>
+    
+    <!-- 兼容名称的圆角尺寸 -->
+    <dimen name="corner_size_large">@dimen/corner_size_lg</dimen>
+    <dimen name="corner_size_small">@dimen/corner_size_sm</dimen>
+    <dimen name="card_corner_radius">@dimen/corner_size_medium</dimen>
+    
+    <!-- 文本尺寸 -->
+    <dimen name="text_size_xxs">10sp</dimen>
+    <dimen name="text_size_xs">12sp</dimen>
+    <dimen name="text_size_sm">14sp</dimen>
+    <dimen name="text_size_body">16sp</dimen>
+    <dimen name="text_size_lg">18sp</dimen>
+    <dimen name="text_size_xl">20sp</dimen>
+    <dimen name="text_size_headline">22sp</dimen>
+    <dimen name="text_size_title">24sp</dimen>
+    <dimen name="text_size_button">16sp</dimen>
+    <dimen name="text_size_subtitle">14sp</dimen>
+    <dimen name="text_size_caption">12sp</dimen>
+    <dimen name="text_size_small">12sp</dimen>
+    <dimen name="text_size_medium">16sp</dimen>
+    <dimen name="text_size_large">18sp</dimen>
+    <dimen name="text_size_xlarge">20sp</dimen>
+    <dimen name="text_size_xxlarge">24sp</dimen>
+    <dimen name="text_size_xxxlarge">30sp</dimen>
+    <dimen name="text_size_huge">36sp</dimen>
+    <dimen name="text_size_h1">36sp</dimen>
+    <dimen name="text_size_h2">30sp</dimen>
+    <dimen name="text_size_h3">24sp</dimen>
+    <dimen name="text_size_h4">20sp</dimen>
+    <dimen name="text_size_h5">18sp</dimen>
+    <dimen name="text_size_h6">16sp</dimen>
+    
+    <!-- 组件尺寸 -->
+    <dimen name="button_height_small">32dp</dimen>
+    <dimen name="button_height_normal">44dp</dimen>
+    <dimen name="button_height_large">48dp</dimen>
+    <dimen name="button_min_height">44dp</dimen>
+    <dimen name="button_min_width">88dp</dimen>
+    <dimen name="edit_text_height">44dp</dimen>
+    <dimen name="checkbox_size">24dp</dimen>
+    <dimen name="radio_button_size">24dp</dimen>
+    <dimen name="switch_track_height">20dp</dimen>
+    <dimen name="switch_thumb_size">24dp</dimen>
+    <dimen name="fab_size_normal">56dp</dimen>
+    <dimen name="fab_size_small">40dp</dimen>
+    <dimen name="fab_size_mini">32dp</dimen>
+    <dimen name="icon_size_xxs">12dp</dimen>
+    <dimen name="icon_size_xs">16dp</dimen>
+    <dimen name="icon_size_sm">20dp</dimen>
+    <dimen name="icon_size_md">24dp</dimen>
+    <dimen name="icon_size_lg">32dp</dimen>
+    <dimen name="icon_size_xl">48dp</dimen>
+    <dimen name="icon_size_xxl">64dp</dimen>
+    <dimen name="avatar_size_sm">32dp</dimen>
+    <dimen name="avatar_size_md">48dp</dimen>
+    <dimen name="avatar_size_lg">64dp</dimen>
+    <dimen name="avatar_size_xl">96dp</dimen>
+    <dimen name="divider_height">1dp</dimen>
+    <dimen name="bottom_sheet_peek_height">200dp</dimen>
+    <dimen name="dialog_width">320dp</dimen>
+    <dimen name="toast_height">48dp</dimen>
+    <dimen name="toolbar_height">56dp</dimen>
+    <dimen name="bottom_nav_height">56dp</dimen>
+    <dimen name="tab_height">48dp</dimen>
+    <dimen name="card_elevation">2dp</dimen>
+    <dimen name="card_elevation_small">1dp</dimen>
+    <dimen name="card_elevation_large">4dp</dimen>
+    <dimen name="card_content_padding">16dp</dimen>
+    <dimen name="progress_bar_height">4dp</dimen>
+    <dimen name="progress_circle_size">48dp</dimen>
+    <dimen name="image_preview_ratio">1.5</dimen>
+    <dimen name="history_item_height">80dp</dimen>
+    <dimen name="camera_preview_height_ratio">1.7777778</dimen>
+    <dimen name="plate_result_min_height">150dp</dimen>
+    <dimen name="grid_spacing">8dp</dimen>
+    <dimen name="list_item_height">56dp</dimen>
+    <dimen name="list_item_padding">16dp</dimen>
+    <dimen name="max_content_width">600dp</dimen>
+</resources>
