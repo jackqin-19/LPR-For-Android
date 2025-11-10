@@ -1,8 +1,12 @@
 package com.example.lpr.api;
 
 import com.example.lpr.model.LicensePlateResult;
+import com.google.gson.*;
+import com.google.gson.annotations.JsonAdapter;
 import com.google.gson.annotations.SerializedName;
+import com.google.gson.reflect.TypeToken;
 
+import java.lang.reflect.Type;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -20,7 +24,8 @@ public class LicensePlateResponse {
     private long logId;
     
     @SerializedName("words_result")
-    private List<PlateResult> wordsResult; // 修正为列表类型，与JSON结构匹配
+    @JsonAdapter(PlateResultListAdapter.class)
+    private List<PlateResult> wordsResult; // 使用自定义适配器处理单/数组兼容
     
     @SerializedName("words_result_num")
     private int wordsResultNum;
@@ -85,8 +90,11 @@ public class LicensePlateResponse {
     public List<LicensePlateResult> toLicensePlateResults() {
         List<LicensePlateResult> results = new ArrayList<>();
         
-        // 优先使用wordsResult列表（与最新JSON结构匹配）
-        if (wordsResult != null && !wordsResult.isEmpty()) {
+        // 优先使用wordsResult列表（通过自定义适配器处理单/数组兼容）
+        if (wordsResult != null) {
+            // 记录解析到的车牌数量（调试信息）
+            System.out.println("解析到的车牌数量: " + wordsResult.size());
+            
             for (PlateResult plateResult : wordsResult) {
                 LicensePlateResult result = new LicensePlateResult();
                 result.setPlateNumber(plateResult.getNumber());
@@ -109,6 +117,28 @@ public class LicensePlateResponse {
         }
         
         return results;
+    }
+    
+    /**
+     * 自定义Gson适配器，处理单个对象或数组的情况
+     */
+    public static class PlateResultListAdapter implements JsonDeserializer<List<PlateResult>> {
+        @Override
+        public List<PlateResult> deserialize(JsonElement json, Type typeOfT, JsonDeserializationContext context) throws JsonParseException {
+            List<PlateResult> results = new ArrayList<>();
+            
+            if (json.isJsonArray()) {
+                // 处理数组情况（多车牌）
+                for (JsonElement element : json.getAsJsonArray()) {
+                    results.add(context.deserialize(element, PlateResult.class));
+                }
+            } else if (json.isJsonObject()) {
+                // 处理单个对象情况（单车牌）
+                results.add(context.deserialize(json, PlateResult.class));
+            }
+            
+            return results;
+        }
     }
     
     /**

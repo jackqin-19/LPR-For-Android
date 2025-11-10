@@ -28,6 +28,8 @@ import java.text.SimpleDateFormat;
 import java.util.Date;
 import java.util.Locale;
 
+import com.google.gson.Gson;
+import com.google.gson.GsonBuilder;
 import okhttp3.OkHttpClient;
 import okhttp3.logging.HttpLoggingInterceptor;
 import retrofit2.Retrofit;
@@ -54,10 +56,15 @@ public class ApiUtils {
                     .addInterceptor(loggingInterceptor)
                     .build();
             
+            // 创建Gson实例，自定义配置
+            Gson gson = new GsonBuilder()
+                    .setLenient() // 设置宽松模式，增强兼容性
+                    .create();
+            
             retrofit = new Retrofit.Builder()
                     .baseUrl(Constants.BASE_URL)
                     .client(client)
-                    .addConverterFactory(GsonConverterFactory.create())
+                    .addConverterFactory(GsonConverterFactory.create(gson))
                     .build();
         }
         return retrofit.create(BaiduApiService.class);
